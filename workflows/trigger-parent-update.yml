@@ -32,7 +32,7 @@ jobs:
             -d '{
               "event_type": "submodule_updated",
               "client_payload": {
-                "submodule": "backend",
+                "submodule": "common",
                 "commit_sha": "'"$COMMIT_SHA"'"
               }
             }'
